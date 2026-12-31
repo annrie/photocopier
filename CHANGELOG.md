@@ -1,3 +1,43 @@
+# v1.5.0.pre.2
+
+## 日本語
+
+Ruby 3.3 / 3.4 対応フォークの、脆弱性に対応したプレビューです。
+
+### 変更内容
+
+- Active Support を 6.1 から 8.1.4.1 以上に更新。6.1 系に修正版が無い脆弱性（High の [GHSA-8474-xrp6-wh69](https://github.com/advisories/GHSA-8474-xrp6-wh69) と Medium 3 件）に対応しました。
+- Photocopier 自体のコードと使い方は変わりません。
+
+### 導入
+
+[このバージョンの README](https://github.com/annrie/photocopier/blob/v1.5.0.pre.2/README.md) を参照してください。RubyGems には公開していません。GitHub から Bundler で導入します。
+
+同じアプリで Active Support 6.1〜8.0 を固定している場合は、8.1 へ上げる必要があります。
+
+### 検証
+
+52 件の RSpec と RuboCop、Ruby 3.3 / 3.4 の CI を確認しています。外部通信はテストでモック化しており、この版での実サーバーとの転送は未検証です。まずバックアップを取り、ステージング環境で確認してください。
+
+## English
+
+A security preview of the Ruby 3.3 / 3.4 compatibility fork.
+
+### Changes
+
+- Update Active Support from 6.1 to 8.1.4.1 or later. This covers advisories with no fix in the 6.1 series: [GHSA-8474-xrp6-wh69](https://github.com/advisories/GHSA-8474-xrp6-wh69) (High) and three Medium ones.
+- Photocopier's own code and usage are unchanged.
+
+### Install
+
+See the [README for this version](https://github.com/annrie/photocopier/blob/v1.5.0.pre.2/README.md). This fork is installed from GitHub through Bundler, not published to RubyGems.
+
+If your application pins Active Support 6.1 to 8.0, it must move to 8.1.
+
+### Verification
+
+Verification covers 52 RSpec examples, RuboCop, and CI on Ruby 3.3 / 3.4. Tests mock external operations, and transfers against real servers have not been verified with this version. Back up first and validate in staging.
+
 # v1.5.0.pre.1
 
 ## 日本語

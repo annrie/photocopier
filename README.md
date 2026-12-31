@@ -19,7 +19,7 @@ Wordmoveから利用する場合は[WordmoveのREADME](https://github.com/annrie
 他のBundlerプロジェクトではGemfileへ追加します。
 
 ```ruby
-gem 'photocopier', git: 'https://github.com/annrie/photocopier.git', tag: 'v1.5.0.pre.1'
+gem 'photocopier', git: 'https://github.com/annrie/photocopier.git', tag: 'v1.5.0.pre.2'
 ```
 
 その後`bundle install`を実行してください。このフォークはRubyGemsには公開していません。
@@ -54,7 +54,7 @@ For Wordmove, follow the [Wordmove README](https://github.com/annrie/wordmove#re
 In another Bundler project, add this to your Gemfile:
 
 ```ruby
-gem 'photocopier', git: 'https://github.com/annrie/photocopier.git', tag: 'v1.5.0.pre.1'
+gem 'photocopier', git: 'https://github.com/annrie/photocopier.git', tag: 'v1.5.0.pre.2'
 ```
 
 Run `bundle install`. This fork has not been published to RubyGems.
